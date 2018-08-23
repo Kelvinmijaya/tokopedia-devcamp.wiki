@@ -3,7 +3,7 @@ Welcome to the tokopedia-devcamp wiki!
 ### Step 1:
 clone this repo `git clone git@github.com:Kelvinmijaya/tokopedia-devcamp.git`
 
-if you dont have nodejs yet, you can install here:<br/>
+if you dont have NodeJS yet, you can install here:<br/>
 https://nodejs.org/en/download/ (use Latest LTS Version: 8.11.4)
 
 or using brew (MacOS): `$ brew install node`
