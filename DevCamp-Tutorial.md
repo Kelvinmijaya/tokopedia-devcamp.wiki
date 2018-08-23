@@ -1,6 +1,6 @@
 Welcome to the tokopedia-devcamp wiki!
 
-Step 1:
+### Step 1:
 clone this repo `git clone git@github.com:Kelvinmijaya/tokopedia-devcamp.git`
 
 if you dont have nodejs yet, you can install it here:
@@ -14,19 +14,19 @@ Optional - you can install yarn:
 
 then run `yarn && yarn start` or `npm && npm start`
 
-Step 2:
+### Step 2:
 Try fetch some data from action > dispatch > redux and then you can get the data in View.
 Loop and change the dummy data in Search Component.
 
-Step 3:
+### Step 3:
 Add `Loadmore button` and handle the Pagination.
 
-Step 4:
+### Step 4:
 Add Variant in Product Card Component
 
-Step 5:
+### Step 5:
 Add route for Product Detail Page
 Fill the dummy data with the real one
 
-Step 6:
+### Step 6:
 Also add variant logic in Product Detail Page
