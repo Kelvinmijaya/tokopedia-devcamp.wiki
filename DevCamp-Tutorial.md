@@ -6,11 +6,11 @@ clone this repo `git clone git@github.com:Kelvinmijaya/tokopedia-devcamp.git`
 if you dont have nodejs yet, you can install here:
 https://nodejs.org/en/download/ (use Latest LTS Version: 8.11.4)
 
-or using brew (MacOS): `$ brew install node`
+or using brew (MacOS): >`brew install node`
 
 Optional - you can install yarn:
 - MacOS `brew install yarn`
-- Windows `https://yarnpkg.com/en/docs/install#windows-stable`
+- Windows https://yarnpkg.com/en/docs/install#windows-stable
 
 then run `yarn && yarn start` or `npm && npm start`
 
