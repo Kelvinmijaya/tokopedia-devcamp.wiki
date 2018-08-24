@@ -25,11 +25,8 @@ Loop and change the dummy data in Search Component.
 Add `Loadmore button` and handle the Pagination.
 
 ### Step 4:
-Add Variant in Product Card Component
-
-### Step 5:
 Add route for Product Detail Page
 Fill the dummy data with the real one
 
-### Step 6:
-Also add variant logic in Product Detail Page
+### Step 5:
+Add Variant logic in Product Detail Page
