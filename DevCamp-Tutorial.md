@@ -1,7 +1,7 @@
 Welcome to the tokopedia-devcamp wiki!
 
 ### Step 1:
-Install Git from MacOS: `brew install git`
+Install Git from MacOS: `brew install git` <br>
 Install Git from Windows: `https://git-scm.com/downloads`
 
 clone this repo `git clone git@github.com:Kelvinmijaya/tokopedia-devcamp.git`
