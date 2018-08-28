@@ -17,6 +17,10 @@ Optional - you can install yarn:
 
 then run `yarn && yarn start` or `npm && npm start`
 
+Please download 2 extension also:
+- React Devtools: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en <br>
+- Redux Devtools: https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en
+
 ### Step 2:
 Try fetch some data from action > dispatch > redux and then you can get the data in View.
 Loop and change the dummy data in Search Component.
