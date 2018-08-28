@@ -15,7 +15,7 @@ Optional - you can install yarn:
 - MacOS `brew install yarn`
 - Windows `https://yarnpkg.com/en/docs/install#windows-stable`
 
-then run `yarn && yarn start` or `npm && npm start`
+then run `yarn && yarn start` or `npm install && npm start`
 
 Please download 2 extension also:
 - React Devtools: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en <br>
