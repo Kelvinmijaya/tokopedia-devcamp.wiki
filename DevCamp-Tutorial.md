@@ -22,15 +22,19 @@ Please download 2 extension also:
 - Redux Devtools: https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en
 
 ### Step 2:
-Try fetch some data from action > dispatch > redux and then you can get the data in View.
-Loop and change the dummy data in Search Component.
+Understand the Lifecycle Component React.
+Import Component.
 
 ### Step 3:
-Add `Loadmore button` and handle the Pagination.
+Try fetch some data using graphql request and then you can get the data in View.
+Loop and change the dummy data in the Search Component.
 
 ### Step 4:
-Add route for Product Detail Page
-Fill the dummy data with the real one
+Add `Loadmore button` and handle the Pagination.
 
 ### Step 5:
-Add Variant logic in Product Detail Page
+Handle Search using a keyword from the search bar.
+
+### Step 6:
+Add a route for Product Detail Page
+Fill the dummy data with the real one
